@@ -1,0 +1,11 @@
+{
+  "title": "Code and data for: A two-number rule for spin squeezing in imperfect atom arrays",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Nguyen, Hoang-Long", "affiliation": "Identity Quantum Computing JSC"},
+    {"name": "Truong, Tuan-Vu", "affiliation": "Identity Quantum Computing JSC; Can Tho University"}
+  ],
+  "description": "Simulation code (Julia), analysis scripts (Python) and data behind every figure and table of the paper 'A two-number rule for spin squeezing in imperfect atom arrays' by H.-L. Nguyen and T.-V. Truong. Includes the exact solution of Ising squeezing dynamics for arbitrary couplings, with dephasing and spontaneous emission, the formula F(kappa, epsilon) for the optimal squeezing, and its tests on arrays with holes, arrays of different shapes and Rydberg-dressed (soft-core) couplings.",
+  "license": "MIT",
+  "keywords": ["spin squeezing", "Ising interactions", "atom arrays", "Rydberg dressing", "quantum metrology"]
+}

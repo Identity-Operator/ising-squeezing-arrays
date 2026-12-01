@@ -4,7 +4,7 @@ Code and data for *A two-number rule for spin squeezing in imperfect atom arrays
 We use the exact solution of Ising dynamics from a product state to compute the spin squeezing of two-dimensional atom arrays with holes, different shapes, dephasing, spontaneous emission and Rydberg-dressed (soft-core) couplings, and we test a parameter-free formula F(κ, ε) for the optimal squeezing against it.
 The repository holds the Julia simulation code, the run scripts that produced every data set, the CSV data, the Python scripts that make the paper figures, and the validation checks.
 
-**Paper:** H.-L. Nguyen and T.-V. Truong, arXiv (2026).
+**Paper:** H.-L. Nguyen and T.-V. Truong, [arXiv:2611.39668](https://arxiv.org/abs/2611.39668) (2026).
 
 ## Requirements
 
